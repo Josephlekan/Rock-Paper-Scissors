@@ -1,0 +1,99 @@
+       body {
+        background-color:rgb(25,25,25);
+        color: white;
+        font-family: Roboto, arial;
+        }
+        
+        .title {
+          font-size: 18px;
+          font-weight: bold;
+          margin-bottom: 30px;
+        }
+        
+        .emojis-img {
+          height: 60px;
+          width: 60px;
+          border: none;
+          border-radius: 30px;
+          
+        }
+        
+        .emojis {
+          border: 3px solid white ;
+          width: 120px;
+          height: 120px;
+          border-radius: 60px;         
+          margin-left: 10px;
+          background-color: transparent;
+          margin-bottom: 50px;
+          cursor: pointer;
+        }
+        
+        .css-result {
+          font-size: 50px;
+          font-weight: bold;
+        }
+        
+        .css-score {
+          font-size: 30px;
+          margin-top: 60px;
+        }
+        
+        .autoplay,
+        .reset-button {
+          padding: 8px 15px;
+          border: none;
+          background-color: white;
+          font-size: 15px;
+          cursor: pointer;
+        }
+
+        .autoplay{
+          margin-left:  20px;
+        }
+        
+        
+
+        .button-subspace {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+       
+     
+        }
+
+        .cover {
+          position: fixed ;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          background-color: rgba(0,  0, 0, 0.7);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        } 
+
+        .sub-class {
+          background-color: white;
+          width: 300px;
+          padding: 25px 20px;
+          border-radius: 10px;
+          color: black
+        }
+
+        .button-container {
+          display: flex;
+          flex-direction:  row;
+          justify-content: space-between;
+        }
+
+        .button-container button {
+           cursor: pointer;
+           border: none;
+           padding: 10px 15px;
+           border: black solid 2px;
+           border-radius: 100px;
+        }
+
+        
